@@ -2,11 +2,14 @@ Welcome to the angular-shopping-cart-example wiki!
 
 # Setup
 
-## Previously Required
+**Previously Required**
+
 Node Npm
 
-## Run
+**Run**
+
 `npm install`
 
-## To Start Server with Livereload
+**To Start Server with Livereload**
+
 `gulp webserver`
